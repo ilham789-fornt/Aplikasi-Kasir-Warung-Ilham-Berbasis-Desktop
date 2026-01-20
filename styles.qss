@@ -1,0 +1,593 @@
+/* ===== GENERAL ===== */
+QWidget {
+    font-family: 'Segoe UI';
+    font-size: 14px;
+}
+
+QMainWindow {
+    background-color: #4a0c629f;
+}
+
+/* ===== LOGIN PAGE ===== */
+#headerLogin {
+    color: #ffffff;
+    padding: 20px;
+    border : 10px;
+    border-radius: 9px
+}
+
+#subtitleLogin {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+#inputPin {
+    padding: 15px;
+    font-size: 24px;
+    border: 2px solid rgb(201, 201, 201);
+    border-radius: 8px;
+    background-color: #0080ffff;
+    min-width: 300px;
+    max-width: 400px;
+}
+
+#tombolMasuk {
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #2196F3;
+    border: none;
+    border-radius: 8px;
+    min-width: 300px;
+    max-width: 400px;
+}
+
+#tombolMasuk:hover {
+    background-color: #1976D2;
+}
+
+#tombolMasuk:pressed {
+    background-color: #0D47A1;
+}
+
+/* ===== HEADER ===== */
+#headerApp {
+    background-color: #2196F3;
+    color: white;
+    padding: 15px 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#headerPage {
+    color: #2196F3;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+#table_riawayat {
+    color: #ffffffff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 0;
+}
+#labelSection {
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 0;
+}
+/* === Header untuk warna produk dan riwayat === */
+QTableWidget#headerProduk QHeaderView::section {
+    background-color: #2196F3;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    border: none;
+}
+QTableWidget#headerRiwayat QHeaderView::section {
+    background-color: #2196F3;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    border: none;
+}
+QTableWidget#headerProduk {
+    border: 1px solid #0b2b40;
+    border-radius: 6px;
+    gridline-color: #1f4d6a;
+    background-color: #0b2b40;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+QTableWidget#headerRiwayat {
+    border: 1px solid #0b2b40;
+    border-radius: 6px;
+    gridline-color: #1f4d6a;
+    background-color: #0b2b40;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+QTableWidget#headercheckout QHeaderView::section {
+    background-color: #2196F3;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    border: none;
+}
+QTableWidget#headercheckout {
+    border: 1px solid #0b2b40;
+    border-radius: 6px;
+    gridline-color: #1f4d6a;
+    background-color: #0b2b40;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+QDialog {
+    background-color: #0c2f4e;     /* samakan dengan riwayat */
+    color: white;
+}
+/* ===== MENU BUTTONS ===== */
+#tombolMenu {
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background-color: #2196F3;
+    border: none;
+    border-radius: 6px;
+    margin: 5px;
+}
+
+#tombolLogout {
+    padding: 10px 20px;
+    font-size: 14px;
+    color: white;
+    background-color: #F44336;
+    border: none;
+    border-radius: 6px;
+}
+
+/* ===== KARTU PRODUK ===== */
+#scrollAreaProduk {
+    background-color: transparent;
+    border: none;
+}
+
+#kartuProduk {
+    background-color: white;
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 10px;
+    margin: (10,10,10,10);
+}
+
+#kartuProduk:hover {
+    border: 2px solid #2196F3;
+}
+
+#namaProduk {
+    border: 2px solid #000000ff;
+    border-radius: 2px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+    min-height: 40px;
+    max-height: 40px;
+}
+
+#hargaProduk {
+    border: 2px solid #000000ff;
+    border-radius: 2px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+    padding: 5px 0;
+}
+
+#labelStok {
+    border: 2px solid #000000ff;
+    border-radius: 2px;
+    color: #000000;
+    font-size: 13px;
+    padding: 5px 0;
+}
+
+#labelHabis {
+    border: 2px solid #000000ff;
+    border-radius: 2px;
+    color: #F44336;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+#tombolTambah {
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+#tombolTambah:hover {
+    background-color: #45a049;
+}
+
+#tombolTambah:disabled {
+    background-color: #BDBDBD;
+    color: #757575;
+}
+
+/* ===== KERANJANG ===== */
+#headerKeranjang {
+    background-color: #2196F3;
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+#scrollKeranjang {
+    background-color: transparent;
+    border: none;
+}
+
+/* Item Keranjang */
+#frameItemKeranjang {
+    background-color: white;
+    border: 1px solid #E0E0E0;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+#namaItemKeranjang {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+#btnHapusItemKeranjang {
+    background-color: #F44336;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+#btnHapusItemKeranjang:hover {
+    background-color: #D32F2F;
+}
+
+#btnQtyKeranjang {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#btnQtyKeranjang:hover {
+    background-color: #1976D2;
+}
+
+#labelQtyKeranjang {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+#totalItemKeranjang {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000000;
+}
+
+#frameTotal {
+    background-color: #005896;
+    border: 2px solid #2196F3;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px 0;
+}
+
+#labelTotalText {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffffff;
+}
+
+#labelTotalHarga {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#tombolBayar {
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 8px;
+}
+
+#tombolBayar:hover {
+    background-color: #45a049;
+}
+
+#tombolBayar:disabled {
+    background-color: #BDBDBD;
+}
+
+#tombolHapusItem {
+    background-color: #F44336;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+#tombolHapusItem:hover {
+    background-color: #D32F2F;
+}
+
+/* ===== BUTTONS ===== */
+#tombolPrimary {
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background-color: #2196F3;
+    border: none;
+    border-radius: 6px;
+}
+
+#tombolPrimary:hover {
+    background-color: #1976D2;
+}
+
+#tombolSuccess {
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 6px;
+}
+
+#tombolSuccess:hover {
+    background-color: #45a049;
+}
+
+#tombolSecondary {
+    padding: 12px 25px;
+    font-size: 14px;
+    color: white;
+    background-color: #9E9E9E;
+    border: none;
+    border-radius: 6px;
+}
+
+#tombolSecondary:hover {
+    background-color: #757575;
+}
+
+QPushButton#tombolEdit {
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    border-radius: 20px;
+    background-color: rgb(13, 78, 129);
+}
+
+#tombolEdit:hover {
+    background-color: rgb(13, 78, 129);
+}
+
+QPushButton#tombolHapus {
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background-color: #ff0000;
+    border-radius: 20px;
+}
+
+#tombolHapus:hover {
+    background-color: #ff0000;
+}
+
+/* ===== TABLE ===== */
+QTableWidget {
+    background-color: #4a0c629f;
+    border: 1px solid #E0E0E0;
+    border-radius: 6px;
+    gridline-color: #E0E0E0;
+}
+
+QTableWidget::item {
+    padding: 8px;
+}
+
+QTableWidget::item:selected {
+    background-color: #E3F2FD;
+    color: #000;
+}
+
+QHeaderView::section {
+    background-color: #2196F3;
+    color: #4a0c629f;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+/* ===== DIALOG ===== */
+#headerDialog {
+    color: white;
+    background-color: #2196F3;
+    border-radius: 6px;
+    padding: 10px;
+}
+
+#inputUangBayar {
+    padding: 12px;
+    font-size: 18px;
+    color: #000;
+    border: 2px solid #E0E0E0;
+    border-radius: 6px;
+    background-color: white;
+}
+
+#inputUangBayar:focus {
+    border: 2px solid #ffffffff;
+}
+
+#labelTotalValue, #labelKembalianValue {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fbfbfbff;
+}
+
+#ButtonKonfirmasi {
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 8px;
+}
+
+#ButtonKonfirmasi:hover {
+    background-color: #45a049;
+}
+
+#ButtonBatal {
+    padding: 15px 30px;
+    font-size: 16px;
+    color: white;
+    background-color: #9E9E9E;
+    border: none;
+    border-radius: 8px;
+}
+
+#ButtonBatal:hover {
+    background-color: #757575;
+}
+
+/* ===== FORM ===== */
+QGroupBox {
+    border: 2px solid #f70000ff;
+    border-radius: 8px;
+    margin-top: 10px;
+    padding: 15px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    color: #2196F3;
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 5px;
+}
+
+QLineEdit {
+    padding: 10px;
+    border: 2px solid #E0E0E0;
+    border-radius: 6px;
+    background-color: #4a0c629f;
+}
+
+QLineEdit:focus {
+    border: 2px solid #2196F3;
+}
+
+QSpinBox {
+    padding: 5px;
+    border: 2px solid #E0E0E0;
+    border-radius: 4px;
+    background-color: #4a0c629f;
+}
+
+QSpinBox:focus {
+    border: 2px solid #2196F3;
+}
+
+/* ===== TAB WIDGET ===== */
+QTabWidget::pane {
+    border: 2px solid #E0E0E0;
+    border-radius: 6px;
+    background-color: #4a0c629f;
+}
+
+QTabBar::tab {
+    padding: 12px 25px;
+    background-color: #2196F3;
+    border: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #2196F3;
+    color: #4a0c629f;
+    font-weight: bold;
+}
+
+QTabBar::tab:hover {
+    background-color: #2196F3;
+}
+
+/* ===== SCROLLBAR ===== */
+QScrollBar:vertical {
+    border: none;
+    background-color: #F5F5F5;
+    width: 12px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #BDBDBD;
+    border-radius: 6px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #9E9E9E;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background-color: #F5F5F5;
+    height: 12px;
+    margin: 0;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #BDBDBD;
+    border-radius: 6px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #9E9E9E;
+}
